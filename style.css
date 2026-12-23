@@ -11,6 +11,12 @@ body {
   text-align: center;
   background-color: var(--white);
   color: #333;
+  .no-bullets {
+  list-style-type: none; /* Removes the bullets */
+  padding: 0;            /* Removes default left indentation */
+  margin: 0;             /* Removes default top/bottom spacing */
+}
+
 }
 
 /* Base Navbar Styles */
